@@ -1,0 +1,3 @@
+Welcome to the HELLO-WORLD wiki!
+python
+Linux and JavaScript are best to me
